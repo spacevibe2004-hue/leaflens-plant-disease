@@ -1,0 +1,41 @@
+Folder PATH listing for volume Work Station
+Volume serial number is 4C8B-B6E1
+A:.
+|   .gitignore
+|   app.py
+|   make_samples.py
+|   README.md
+|   requirements.txt
+|   robots.txt
+|   structure.txt
+|   
++---src
+|       __init__.py
+|       
++---static
+|   +---css
+|   |       style.css
+|   |       
+|   +---js
+|   |       main.js
+|   |       
+|   +---samples
+|   |       Corn_Gray_Leaf_Spot.jpg
+|   |       Potato_Early_Blight.jpg
+|   |       Tomato_Early_Blight.jpg
+|   |       Tomato_Healthy.jpg
+|   |       Tomato_Late_Blight.jpg
+|   |       
+|   \---uploads
+|           .gitkeep
+|           
++---templates
+|       about.html
+|       index.html
+|       results.html
+|       
+\---tests
+        live_test.py
+        test_flask.py
+        verify_routes.py
+        
